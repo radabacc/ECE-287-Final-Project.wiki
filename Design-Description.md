@@ -1,3 +1,3 @@
 Design Description: 
 
-The design of the game would have been through a Finite State Machine keeping track of the different stages of the game. Always blocks for movement around the board and always blocks for checking collisions of different trails and borders. 
+The design of the game would have been through a Finite State Machine keeping track of the different stages of the game. Always blocks for movement around the board and always blocks for checking collisions of different trails and borders. The past trails and player movements would need to be stored inside a big register holding all the information as to where both players have been with that always block checking if both players have been on the same tile and then checking who was there first to determine the winner. 
