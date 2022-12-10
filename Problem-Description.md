@@ -1,4 +1,4 @@
-Welcome to the ECE-287-Final-Project wiki!
+Problem description: 
 
 
 Problems we needed to solve:
