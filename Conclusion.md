@@ -1,0 +1,1 @@
+Our project did not end up getting completed on time. We ended up with the working VGA module and a class that drew an image to the screen. This image could be changed by updating the bits of the image by hardcoding them. The color of the pixels could also be changed by hardcoding the pixels inside the code. 
